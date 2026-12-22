@@ -7,3 +7,5 @@
 ## Aturan khusus proyek
 
 Tambahkan aturan khusus proyek di bawah heading ini.
+
+See `docs/README.md` for the project documentation tree.
