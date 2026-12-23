@@ -142,6 +142,7 @@ Project skills are stored in `.agents/skills/`.
 - `test-driven-development`: use when implementing a feature or bug fix, before writing implementation code.
 - `systematic-debugging`: use when encountering a bug, test failure, or unexpected behavior, before proposing fixes.
 - `verification-before-completion`: use when about to claim work is complete, fixed, or passing, before committing or creating a pull request.
+- `app-testing`: use when adding or changing business logic, endpoints, or database access, to plan and write non-UI tests.
 
 ### Disabled skills
 Do not use these skills, even if they are installed or match the task.
