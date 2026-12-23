@@ -29,7 +29,7 @@ Write the review in simple English. Do not use em dashes, en dashes, or emojis.
 
 - Behavior or business rule changes update the feature PRD, including change history.
 - API, database, or architecture changes update the technical docs.
-- A new library, environment variable, or setup step updates `docs/04-global-technical/environment-setup.md`.
+- A new library, environment variable, or setup step updates `docs/04-global-technical/setup.md`.
 - README is updated only when a feature, a document path, run instructions, or a key link changed.
 - Docs stay brief and do not copy large blocks of code.
 - If no documentation was needed, the reason is clear (typo, styling, or a bug fix that only restores documented behavior).

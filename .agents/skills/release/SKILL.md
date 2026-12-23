@@ -17,7 +17,7 @@ Never push, deploy, or merge without permission.
 - Deploy steps: `docs/05-release/deployment.md`
 - Feature acceptance criteria: `docs/03-features/FXX-name/prd.md` and `docs/03-features/FXX-name/testing.md`
 
-Also read `AGENTS.md` and `docs/04-global-technical/environment-setup.md` when setup or run steps matter.
+Also read `AGENTS.md` and `docs/04-global-technical/setup.md` when setup or run steps matter.
 
 ## Before release
 
