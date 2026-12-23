@@ -1,13 +1,14 @@
 # AI Rules
 
 ## Project context
-- App name: rulebi-web-react
-- Description: This template is for a React web app that uses ReUI.
-- Target users: people who copy the template
-- Tech stack: React, Tailwind CSS, shadcn/ui, and ReUI
+- App name: [fill in]
+- Description: [1 to 2 sentences]
+- Target users: [fill in]
+- Tech stack: React, Tailwind CSS, shadcn/ui, ReUI
+- Code status: no application code yet. When asked to scaffold, propose Vite or Next.js, wait for approval, then fill in "Commands" and add a CI workflow.
 
 ## UI library
-- Stack: React, Tailwind CSS, shadcn/ui, ReUI (primitives: Base UI).
+- Primitives: Base UI. Do not mix with Radix.
 - Reuse existing components first, then ReUI or shadcn/ui. Build custom only if neither fits.
 - Read the real component API before using it. Do not guess props.
 - Use theme tokens from `docs/02-global-design/design-system.md`. Do not hardcode colors.
@@ -25,10 +26,9 @@
 Create a file only when there is real content for it.
 - `docs/01-product/overview.md`: problem, goals, target users, scope, feature priority.
 - `docs/02-global-design/design-system.md`: navigation and shared UI rules.
-- Design rules live in `docs/02-global-design/design-system.md`. When a skill would write design corrections to `DESIGN.md`, write them to `docs/02-global-design/design-system.md` instead, under a "Design corrections" section.
 - `docs/03-features/FXX-name/`: `prd.md`, `design.md`, `technical.md`, `testing.md` (copy from `_template/`).
 - `docs/04-global-technical/`: `architecture.md`, `database.md`, `setup.md`.
-- `docs/05-release/release-notes.md`
+- `docs/05-release/`: `release-notes.md`, `deployment.md`.
 - `docs/06-operations/maintenance-log.md`
 - `docs/07-notes/decision-log.md`
 
@@ -139,42 +139,21 @@ When `docs/01-product/overview.md` does not exist yet:
 
 ## Skills
 
-### Required skills
 Project skills are stored in `.agents/skills/`.
-- `write-prd`: use when turning an idea and interview answers into a feature PRD, or when creating a new feature or making a major change.
-- `skill-creator`: use when creating a skill, editing an existing skill, or measuring skill performance.
-- `frontend-design`: use when building new UI or reshaping an existing UI and the visual design needs a clear direction.
-- `webapp-testing`: use when testing a local web application, checking UI behavior, or capturing browser screenshots and logs.
-- `code-review`: use when reviewing a change before merge, covering requirements, docs, tests, secrets, and scope.
-- `release`: use when preparing a release or writing release notes in `docs/05-release/release-notes.md`.
-- `test-driven-development`: use when implementing a feature or bug fix, before writing implementation code.
-- `systematic-debugging`: use when encountering a bug, test failure, or unexpected behavior, before proposing fixes.
-- `verification-before-completion`: use when about to claim work is complete, fixed, or passing, before committing or creating a pull request.
-- `app-testing`: use when adding or changing business logic, endpoints, or database access, to plan and write non-UI tests.
-- `security-audit`: use when reviewing security, auditing a codebase, or checking a change for security issues.
-- `animate`: use when building an animation from scratch and deciding purpose, tool, properties, curve, and duration.
-- `animate-expo`: use when building animations in React Native or Expo.
-- `animation-performance`: use when an animation is janky or motion must stay inside the frame budget.
-- `animation-vocabulary`: use when turning a vague description of a motion effect into its exact term.
-- `apple-design`: use when building or reviewing gesture-driven UI, springs, or interruptible transitions.
-- `ask-emil`: use when choosing which design or animation skill fits the current task.
-- `ask-sonner`: use when installing or configuring Sonner toast notifications.
-- `break-ui`: use when testing a UI with worst-case data such as long names, missing fields, or empty states.
-- `choreograph`: use when several elements animate together and the motion needs to read as one sequence.
-- `emil-design-eng`: use when building or reviewing UI polish, component interactions, or animation decisions.
-- `find-animation-opportunities`: use when looking for places that should animate and rejecting motion that should not.
-- `fix-layout-shift`: use when content jumps as fonts, images, or data load, or when controls move before a click.
-- `gestures`: use when building drag, swipe, or sheet interactions that must track the finger and stay interruptible.
-- `improve-animations`: use when auditing motion code and writing a prioritized animation plan.
-- `interrupt-ui`: use when an animation jumps, restarts, or blocks the page after a quick second trigger.
-- `learn-taste`: use when turning design corrections from a session into written rules.
-- `mobile-native`: use when making a web app feel native on a phone.
-- `pick-ui-library`: use when choosing a frontend library for a UI task.
-- `prototype`: use when building several different versions of a UI piece behind a visual picker.
-- `remove-animations`: use when finding and removing animations an interface does not need.
-- `review-animations`: use when reviewing animation and motion code against a high craft bar.
-- `ui-research`: use when researching how other products solve a UI question before building.
-- `write-swift`: use when writing modern Swift, including concurrency, protocols, and API design.
+
+### Required skills
+- `write-prd`: new feature or major change.
+- `test-driven-development`: before writing implementation code.
+- `app-testing`: business logic, endpoints, or database access.
+- `systematic-debugging`: any bug or failing test, before proposing a fix.
+- `verification-before-completion`: before claiming work is done.
+- `code-review`: before merge.
+
+### Optional skills
+Use when the task calls for it.
+- UI: `frontend-design`, `emil-design-eng`, `animate`, `review-animations`, `break-ui`, `mobile-native`.
+- Quality and release: `webapp-testing` (needs Python), `security-audit`, `release`.
+- Tooling: `skill-creator`.
 
 ### Disabled skills
 Do not use these skills, even if they are installed or match the task.
@@ -186,7 +165,7 @@ Do not use these skills, even if they are installed or match the task.
 - When the user asks to enable a skill again, remove it from "Disabled skills".
 - If a disabled skill seems necessary for a task, say so and wait. Do not use it without permission.
 - If you find or create a project skill that is not listed, propose adding it and wait for approval.
-- Only list skills stored in this project under "Required skills". Personal or global skills may be listed under "Disabled skills" when the user asks.
+- Only list skills stored in this project under "Required skills" or "Optional skills". Personal or global skills may be listed under "Disabled skills" when the user asks.
 - If a listed skill no longer exists, say so and suggest removing it.
 - Keep each entry to one line. Do not copy the content of a skill.
 
