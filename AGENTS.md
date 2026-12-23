@@ -25,6 +25,7 @@
 Create a file only when there is real content for it.
 - `docs/01-product/overview.md`: problem, goals, target users, scope, feature priority.
 - `docs/02-global-design/design-system.md`: navigation and shared UI rules.
+- Design rules live in `docs/02-global-design/design-system.md`. When a skill would write design corrections to `DESIGN.md`, write them to `docs/02-global-design/design-system.md` instead, under a "Design corrections" section.
 - `docs/03-features/FXX-name/`: `prd.md`, `design.md`, `technical.md`, `testing.md` (copy from `_template/`).
 - `docs/04-global-technical/`: `architecture.md`, `database.md`, `setup.md`.
 - `docs/05-release/release-notes.md`
