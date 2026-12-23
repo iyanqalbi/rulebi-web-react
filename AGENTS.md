@@ -133,7 +133,12 @@ When `docs/01-product/overview.md` does not exist yet:
 
 ### Required skills
 Project skills are stored in `.agents/skills/`.
-- (none yet)
+- `write-prd`: use when turning an idea and interview answers into a feature PRD, or when creating a new feature or making a major change.
+- `skill-creator`: use when creating a skill, editing an existing skill, or measuring skill performance.
+- `frontend-design`: use when building new UI or reshaping an existing UI and the visual design needs a clear direction.
+- `webapp-testing`: use when testing a local web application, checking UI behavior, or capturing browser screenshots and logs.
+- `code-review`: use when reviewing a change before merge, covering requirements, docs, tests, secrets, and scope.
+- `release`: use when preparing a release or writing release notes in `docs/05-release/release-notes.md`.
 
 ### Disabled skills
 Do not use these skills, even if they are installed or match the task.
