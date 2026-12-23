@@ -1,10 +1,17 @@
 # AI Rules
 
 ## Project context
-- App name: [fill in]
-- Description: [1 to 2 sentences]
-- Target users: [fill in]
-- Tech stack: [fill in]
+- App name: rulebi-web-react
+- Description: This template is for a React web app that uses ReUI.
+- Target users: people who copy the template
+- Tech stack: React, Tailwind CSS, shadcn/ui, and ReUI
+
+## UI library
+- Stack: React, Tailwind CSS, shadcn/ui, ReUI (primitives: Base UI).
+- Reuse existing components first, then ReUI or shadcn/ui. Build custom only if neither fits.
+- Read the real component API before using it. Do not guess props.
+- Use theme tokens from `docs/02-global-design/design-system.md`. Do not hardcode colors.
+- Do not use ReUI Pro blocks unless we have a license.
 
 ## Reading documents
 - Start with `docs/README.md` to see the document map and feature list.
