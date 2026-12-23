@@ -117,6 +117,13 @@ When `docs/01-product/overview.md` does not exist yet:
 - Ask before changing CI or deployment configuration.
 - List manual test cases (for example UAT) in the feature `testing.md`.
 
+## Security testing
+- For features that touch login, permissions, payments, file uploads, or personal data, test access control and malicious input.
+- For features with user-owned data, test that one user cannot read or change another user's data.
+- Run dependency, secret, and static analysis scans in CI.
+- Run a security review before each release. Report findings by severity.
+- Only test local or staging environments that we own, never production.
+
 ## Git rules
 - Never work directly on the main branch. Create a branch per task: `feature/F02-short-name`, `fix/short-name`, or `docs/short-name`.
 - Make small commits, one logical change each.
@@ -143,6 +150,7 @@ Project skills are stored in `.agents/skills/`.
 - `systematic-debugging`: use when encountering a bug, test failure, or unexpected behavior, before proposing fixes.
 - `verification-before-completion`: use when about to claim work is complete, fixed, or passing, before committing or creating a pull request.
 - `app-testing`: use when adding or changing business logic, endpoints, or database access, to plan and write non-UI tests.
+- `security-audit`: use when reviewing security, auditing a codebase, or checking a change for security issues.
 
 ### Disabled skills
 Do not use these skills, even if they are installed or match the task.
