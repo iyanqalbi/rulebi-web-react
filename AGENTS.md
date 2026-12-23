@@ -151,6 +151,29 @@ Project skills are stored in `.agents/skills/`.
 - `verification-before-completion`: use when about to claim work is complete, fixed, or passing, before committing or creating a pull request.
 - `app-testing`: use when adding or changing business logic, endpoints, or database access, to plan and write non-UI tests.
 - `security-audit`: use when reviewing security, auditing a codebase, or checking a change for security issues.
+- `animate`: use when building an animation from scratch and deciding purpose, tool, properties, curve, and duration.
+- `animate-expo`: use when building animations in React Native or Expo.
+- `animation-performance`: use when an animation is janky or motion must stay inside the frame budget.
+- `animation-vocabulary`: use when turning a vague description of a motion effect into its exact term.
+- `apple-design`: use when building or reviewing gesture-driven UI, springs, or interruptible transitions.
+- `ask-emil`: use when choosing which design or animation skill fits the current task.
+- `ask-sonner`: use when installing or configuring Sonner toast notifications.
+- `break-ui`: use when testing a UI with worst-case data such as long names, missing fields, or empty states.
+- `choreograph`: use when several elements animate together and the motion needs to read as one sequence.
+- `emil-design-eng`: use when building or reviewing UI polish, component interactions, or animation decisions.
+- `find-animation-opportunities`: use when looking for places that should animate and rejecting motion that should not.
+- `fix-layout-shift`: use when content jumps as fonts, images, or data load, or when controls move before a click.
+- `gestures`: use when building drag, swipe, or sheet interactions that must track the finger and stay interruptible.
+- `improve-animations`: use when auditing motion code and writing a prioritized animation plan.
+- `interrupt-ui`: use when an animation jumps, restarts, or blocks the page after a quick second trigger.
+- `learn-taste`: use when turning design corrections from a session into written rules.
+- `mobile-native`: use when making a web app feel native on a phone.
+- `pick-ui-library`: use when choosing a frontend library for a UI task.
+- `prototype`: use when building several different versions of a UI piece behind a visual picker.
+- `remove-animations`: use when finding and removing animations an interface does not need.
+- `review-animations`: use when reviewing animation and motion code against a high craft bar.
+- `ui-research`: use when researching how other products solve a UI question before building.
+- `write-swift`: use when writing modern Swift, including concurrency, protocols, and API design.
 
 ### Disabled skills
 Do not use these skills, even if they are installed or match the task.
