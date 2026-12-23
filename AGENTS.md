@@ -25,6 +25,7 @@
 Create a file only when there is real content for it.
 - `docs/01-product/overview.md`: problem, goals, target users, scope, feature priority.
 - `docs/02-global-design/design-system.md`: navigation and shared UI rules.
+- Design rules live in `docs/02-global-design/design-system.md`. When a skill would write design corrections to `DESIGN.md`, write them to `docs/02-global-design/design-system.md` instead, under a "Design corrections" section.
 - `docs/03-features/FXX-name/`: `prd.md`, `design.md`, `technical.md`, `testing.md` (copy from `_template/`).
 - `docs/04-global-technical/`: `architecture.md`, `database.md`, `setup.md`.
 - `docs/05-release/release-notes.md`
@@ -117,6 +118,13 @@ When `docs/01-product/overview.md` does not exist yet:
 - Ask before changing CI or deployment configuration.
 - List manual test cases (for example UAT) in the feature `testing.md`.
 
+## Security testing
+- For features that touch login, permissions, payments, file uploads, or personal data, test access control and malicious input.
+- For features with user-owned data, test that one user cannot read or change another user's data.
+- Run dependency, secret, and static analysis scans in CI.
+- Run a security review before each release. Report findings by severity.
+- Only test local or staging environments that we own, never production.
+
 ## Git rules
 - Never work directly on the main branch. Create a branch per task: `feature/F02-short-name`, `fix/short-name`, or `docs/short-name`.
 - Make small commits, one logical change each.
@@ -133,7 +141,40 @@ When `docs/01-product/overview.md` does not exist yet:
 
 ### Required skills
 Project skills are stored in `.agents/skills/`.
-- (none yet)
+- `write-prd`: use when turning an idea and interview answers into a feature PRD, or when creating a new feature or making a major change.
+- `skill-creator`: use when creating a skill, editing an existing skill, or measuring skill performance.
+- `frontend-design`: use when building new UI or reshaping an existing UI and the visual design needs a clear direction.
+- `webapp-testing`: use when testing a local web application, checking UI behavior, or capturing browser screenshots and logs.
+- `code-review`: use when reviewing a change before merge, covering requirements, docs, tests, secrets, and scope.
+- `release`: use when preparing a release or writing release notes in `docs/05-release/release-notes.md`.
+- `test-driven-development`: use when implementing a feature or bug fix, before writing implementation code.
+- `systematic-debugging`: use when encountering a bug, test failure, or unexpected behavior, before proposing fixes.
+- `verification-before-completion`: use when about to claim work is complete, fixed, or passing, before committing or creating a pull request.
+- `app-testing`: use when adding or changing business logic, endpoints, or database access, to plan and write non-UI tests.
+- `security-audit`: use when reviewing security, auditing a codebase, or checking a change for security issues.
+- `animate`: use when building an animation from scratch and deciding purpose, tool, properties, curve, and duration.
+- `animate-expo`: use when building animations in React Native or Expo.
+- `animation-performance`: use when an animation is janky or motion must stay inside the frame budget.
+- `animation-vocabulary`: use when turning a vague description of a motion effect into its exact term.
+- `apple-design`: use when building or reviewing gesture-driven UI, springs, or interruptible transitions.
+- `ask-emil`: use when choosing which design or animation skill fits the current task.
+- `ask-sonner`: use when installing or configuring Sonner toast notifications.
+- `break-ui`: use when testing a UI with worst-case data such as long names, missing fields, or empty states.
+- `choreograph`: use when several elements animate together and the motion needs to read as one sequence.
+- `emil-design-eng`: use when building or reviewing UI polish, component interactions, or animation decisions.
+- `find-animation-opportunities`: use when looking for places that should animate and rejecting motion that should not.
+- `fix-layout-shift`: use when content jumps as fonts, images, or data load, or when controls move before a click.
+- `gestures`: use when building drag, swipe, or sheet interactions that must track the finger and stay interruptible.
+- `improve-animations`: use when auditing motion code and writing a prioritized animation plan.
+- `interrupt-ui`: use when an animation jumps, restarts, or blocks the page after a quick second trigger.
+- `learn-taste`: use when turning design corrections from a session into written rules.
+- `mobile-native`: use when making a web app feel native on a phone.
+- `pick-ui-library`: use when choosing a frontend library for a UI task.
+- `prototype`: use when building several different versions of a UI piece behind a visual picker.
+- `remove-animations`: use when finding and removing animations an interface does not need.
+- `review-animations`: use when reviewing animation and motion code against a high craft bar.
+- `ui-research`: use when researching how other products solve a UI question before building.
+- `write-swift`: use when writing modern Swift, including concurrency, protocols, and API design.
 
 ### Disabled skills
 Do not use these skills, even if they are installed or match the task.
