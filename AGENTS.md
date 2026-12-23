@@ -1,18 +1,40 @@
 # AI Rules
 
 ## Project context
-- App name: Rulebi
-- Description: A reusable template of rules, documentation, and skills for coding agents.
-- Target users: people who copy this template into a project
-- Tech stack: Markdown documentation. No application code yet.
+- App name: [fill in]
+- Description: [1 to 2 sentences]
+- Target users: [fill in]
+- Tech stack: [fill in]
 
 ## Reading documents
-- Start with `README.md` to see the document map.
-- Read `docs/README.md` for the documentation tree.
-- Read only the feature folder in `docs/03-features/` for the feature you are working on.
+- Start with `docs/README.md` to see the document map and feature list.
+- Read only the folder in `docs/03-features/` for the feature you are working on.
+- Read `docs/01-product/` for product goals and user context.
+- Read `docs/02-global-design/` for UI work.
 - Read `docs/04-global-technical/` when the task touches architecture, database, or setup.
-- Read `docs/01-product/` when you need product goals or user context.
-- Ignore the `docs/99-archive/` folder.
+- Ignore `docs/99-archive/`.
+
+## Document locations
+Create a file only when there is real content for it.
+- `docs/01-product/overview.md`: problem, goals, target users, scope, feature priority.
+- `docs/02-global-design/design-system.md`: navigation and shared UI rules.
+- `docs/03-features/FXX-name/`: `prd.md`, `design.md`, `technical.md`, `testing.md` (copy from `_template/`).
+- `docs/04-global-technical/`: `architecture.md`, `database.md`, `setup.md`.
+- `docs/05-release/release-notes.md`
+- `docs/06-operations/maintenance-log.md`
+- `docs/07-notes/decision-log.md`
+
+## First-time setup (new project)
+When `docs/01-product/overview.md` does not exist yet:
+1. Ask the user to describe the idea in their own words.
+2. Interview them, following "Clarifying requirements": problem, users, main goal, platform, first version scope, out of scope.
+3. Summarize your understanding and get approval.
+4. Write `overview.md`, then update `docs/README.md` and "Project context" in this file.
+5. List the features and ask which belong in the first version.
+6. Write the PRD for one feature at a time, starting with the highest priority.
+7. Propose tech stack options with trade-offs. Record the choice after approval.
+- Mark unknown items as "TBD". Label your own suggestions "proposed" until approved.
+- Do not write application code until the overview and the first PRD are approved.
 
 ## Working rules
 - Before working on a request, check it critically for unclear or missing requirements (see "Clarifying requirements").
@@ -28,42 +50,31 @@
 - Ask at most 3 questions at a time, most important first. Continue if important points are still unclear.
 - Do not ask what the documents or code already answer.
 - For small and clear tasks, proceed without questions.
-- Record the decisions in the feature PRD.
+- Record the decisions in the related document.
 
 ## Feature updates and new features
-- Minor update (new field, validation change, small flow change): update the existing feature files. Do not create a new PRD.
+- Minor update (new field, validation change, small flow change): update the existing feature PRD. Do not create a new PRD.
 - Major change (main flow or feature goal changes): keep the same folder, rewrite the affected sections, and get approval before building.
-- New feature (solves a different problem and can stand alone): copy `docs/03-features/_template/` to `docs/03-features/FXX-name/`.
+- New feature (solves a different problem and can stand alone): create `docs/03-features/FXX-name/` from `_template/`.
 - If unsure which one applies, ask.
 
 ## When to write documentation
-- Behavior or business rule changes: update the feature PRD and add a line to its change history (date, change, reason).
-- API, database, or architecture changes: update `docs/04-global-technical/`, or the technical file of the feature if only that feature uses it.
-- New library, environment variable, or setup step: update `docs/04-global-technical/environment-setup.md`.
+- Behavior or business rule changes: update the feature `prd.md` and add a line to "Change history" (date, change, reason).
+- API, database, or architecture changes: update `docs/04-global-technical/`, or the feature `technical.md` if only that feature uses it.
+- New library, environment variable, or setup step: update `docs/04-global-technical/setup.md`.
 - Important or hard to reverse decision: record the date, decision, and reason in `docs/07-notes/decision-log.md`.
-- Target users or product goals change: update `docs/01-product/` after approval.
+- Target users or product goals change: update `docs/01-product/overview.md` after approval.
 
 ## No documentation needed
 - Typos, minor styling, or refactoring without behavior changes.
 - Bug fixes that only restore documented behavior.
 - Unused experiments.
 
-## README.md rules
-README is the project index, not the place for details. Keep it under 100 lines.
-
-README content, in order:
-1. Project name and short description.
-2. How to run it (details in `docs/04-global-technical/environment-setup.md`).
-3. Feature list: code, name, status (planned, in progress, released), file link.
-4. Document map: file name and when to read it.
-5. Key links: Figma, task tracker, staging, production.
-
-Update README when:
-- A feature is added or removed, or its status changes.
-- A document is added, moved, or renamed.
-- Run instructions or key links change.
-
-README must not copy PRDs, technical documents, or change history.
+## README rules
+- `README.md` (root): project name, short description, how to run it, link to `docs/README.md`.
+- `docs/README.md`: document map (file and when to read it), feature list (code, name, status: planned, in progress, released), key links.
+- Keep each under 100 lines. Link to details, do not copy them.
+- Update them when features, statuses, documents, run instructions, or key links change.
 
 ## Language and style
 - Write all documentation in simple, clear English.
@@ -80,7 +91,7 @@ README must not copy PRDs, technical documents, or change history.
 - If documents and code conflict, ask which one is correct.
 
 ## Technical rules
-- Commands: install not available yet, run not available yet, test not available yet, lint not available yet.
+- Commands: install `[fill in]`, run `[fill in]`, test `[fill in]`, lint `[fill in]`.
 - Run lint and tests before finishing.
 - Ask before adding a new dependency.
 - Change the database only through migration files.
@@ -97,7 +108,7 @@ README must not copy PRDs, technical documents, or change history.
 - If the project has no CI pipeline yet, say so and propose one. Set it up only after approval.
 - Do not skip, delete, or weaken tests to make CI pass.
 - Ask before changing CI or deployment configuration.
-- List manual test cases (for example UAT) in the feature testing file.
+- List manual test cases (for example UAT) in the feature `testing.md`.
 
 ## Git rules
 - Never work directly on the main branch. Create a branch per task: `feature/F02-short-name`, `fix/short-name`, or `docs/short-name`.
@@ -114,7 +125,8 @@ README must not copy PRDs, technical documents, or change history.
 ## Skills
 
 ### Required skills
-- `write-prd`: use when creating a new feature or making a major change. This skill is not in the repository yet.
+Project skills are stored in `.agents/skills/`.
+- (none yet)
 
 ### Disabled skills
 Do not use these skills, even if they are installed or match the task.
